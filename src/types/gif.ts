@@ -1,5 +1,3 @@
-// Modelo de dominio: la forma en que NUESTRA app entiende un GIF.
-// Los componentes solo conocen este tipo, nunca la respuesta cruda de Giphy.
 export interface Gif {
   id: string
   title: string
